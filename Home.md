@@ -1,4 +1,4 @@
-#Alkutoimet
+[#Alkutoimet
 Sovelluksen käyttöliitymä tehdään Qt6- työkaluilla. Niiden asennusta varten tehdään Python virtuaaliympäristö. Sen pitää käyttää Python versiota 3.9, uudempia versiota ei ole tuettu PyQt6- kirjastoa käytettäessä.
 #Virtuaaliympärostön luominen
 Virtuaaliympärostön luominen vaatii PowerShell- skrpitien suoritusoikeudet Visual Studio Codea käytettäessä. Ne annetaan PowerShell-ikkunassa, joka on avattava järjestelmävalvojana. Oikeus annetaan seuraavasti 
@@ -12,3 +12,4 @@ PyQt6 on työpöytäsovellusten luomiseen tarkoitettu kirjasto, joka hyödyntä�
 Varsinainen kirjasto
 Lib\site-packages\qt6_applications\Qt\bin\designer.exe
 
+](https://github.com/TiViOpetus/FitnessGUI.wiki.git)
