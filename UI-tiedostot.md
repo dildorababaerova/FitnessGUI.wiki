@@ -3,6 +3,8 @@ Mika Vainio edited this page 3 days ago · [12 revisions](https://github.com/TiV
  Pages 3
 Find a page…
 [Home](https://github.com/TiViOpetus/FitnessGUI/wiki)
+
+
 [PyQt6 korvaaminen PyQt5:llä](https://github.com/TiViOpetus/FitnessGUI/wiki/PyQt6-korvaaminen-PyQt5:ll%C3%A4)
 [UI tiedostot](https://github.com/TiViOpetus/FitnessGUI/wiki/UI-tiedostot)
 [UI-tiedoston kääntäminen](https://github.com/TiViOpetus/FitnessGUI/wiki/UI-tiedostot#ui-tiedoston-k%C3%A4%C3%A4nt%C3%A4minen)
